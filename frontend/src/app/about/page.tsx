@@ -6,17 +6,20 @@ import img63 from "../../res/images/63-SJG04755.jpg";
 import img92 from "../../res/images/92-SJG05535.jpg";
 import img73 from "../../res/images/73-SJG05090.jpg";
 
-export interface ContactProps {}
+export interface ContactProps { }
 
 const Contact: FunctionComponent<ContactProps> = () => {
   return (
     <div className="mt-4 w-full border-t-2 border-white">
-      <p className="mt-8 mb-8">
-        For booking and other inquiries, please contact us at{" "}
+      <h1 className="mt-4 font-extrabold text-lg" >Contact</h1>
+      <p className="mt-4 mb-4">
+        For booking and other inquiries, please email us at{" "}
         <a className="font-bold" href="mailto:moonshake.band23@gmail.com">
           moonshake.band23@gmail.com
         </a>
       </p>
+      <h1 className="mt-4 font-extrabold text-lg">About</h1>
+      <p className="mt-4 mb-4">Moonshake is a psych-rock band from Denver, CO formed in 2024. The riffs are heavy, the live shows sweaty, the production undeniably self-produced.</p>
       <div className="flex flex-col justify-center items-center">
         <Image src={img37} alt="" className="w-1/2 h-1/2 object-cover" />
         <Image src={img63} alt="" className="w-1/2 h-1/2 object-cover" />
